@@ -1,0 +1,3 @@
+
+database_url: "postgres://postgres:tb7oV7YcmQt-QRFam6F_@localhost:5432/postgres?sslmode=disable"
+listen_addr: ":8080"
